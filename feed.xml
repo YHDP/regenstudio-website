@@ -5,8 +5,19 @@
     <link>https://www.regenstudio.world/blog.html</link>
     <description>Innovations that regenerate Humans, Cities and Nature.</description>
     <language>en</language>
-    <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     <atom:link href="https://www.regenstudio.world/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A passport for a piece of furniture</title>
+      <link>https://www.regenstudio.world/blog/richting-een-meubelpaspoort/</link>
+      <guid isPermaLink="true">https://www.regenstudio.world/blog/richting-een-meubelpaspoort/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Regen Studio and Meubelmakerij Houtgoed explored which information a small furniture maker needs for a digital product passport: 218 data points, 129 in the passport and 89 in the maker&apos;s own records. We built a system that follows the working day, let the 3D model help fill it in, and put the passport of the Stadstoel, with version control, on the maker&apos;s own website.</description>
+      <author>noreply@regenstudio.world (Yvo Hunink de Paiva)</author>
+      <category>Client Projects</category>
+      <category>Digital Product Passport</category>
+      <enclosure url="https://www.regenstudio.world/Blogs/richting-een-meubelpaspoort/header.webp" type="image/webp" length="58036" />
+    </item>
     <item>
       <title>The EU DPP Registry&apos;s API and battery data model are out: what to build before February 2027</title>
       <link>https://www.regenstudio.world/blog/dpp-registry-technical-package/</link>
@@ -217,17 +228,6 @@
       <author>noreply@regenstudio.world (Yvo Hunink de Paiva)</author>
       <category>Digital Product Passport</category>
       <enclosure url="https://www.regenstudio.world/Images/demo-battery-passport.svg" type="image/svg+xml" length="8048" />
-    </item>
-    <item>
-      <title>The Art of Emergence: An Interactive Triangle Ecosystem</title>
-      <link>https://www.regenstudio.world/blog/emergent-triangles/</link>
-      <guid isPermaLink="true">https://www.regenstudio.world/blog/emergent-triangles/</guid>
-      <pubDate>Mon, 09 Feb 2026 00:00:00 GMT</pubDate>
-      <description>On our homepage lives an interactive ecosystem of triangles. Hover, drag, cluster, freeze, and share your creation. Here&apos;s how to use it — and why emergence matters for regenerative innovation.</description>
-      <author>noreply@regenstudio.world (Regen Studio)</author>
-      <category>AI</category>
-      <category>Innovation Services</category>
-      <enclosure url="https://www.regenstudio.world/Blogs/emergent-triangles/hero-triangles.png" type="image/png" length="673829" />
     </item>
   </channel>
 </rss>
