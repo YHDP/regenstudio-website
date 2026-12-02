@@ -5,8 +5,19 @@
     <link>https://www.regenstudio.world/blog.html</link>
     <description>Innovations that regenerate Humans, Cities and Nature.</description>
     <language>en</language>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <atom:link href="https://www.regenstudio.world/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What the Circular Economy Act is expected to mean for Digital Product Passports</title>
+      <link>https://www.regenstudio.world/blog/circular-economy-act-dpp/</link>
+      <guid isPermaLink="true">https://www.regenstudio.world/blog/circular-economy-act-dpp/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Written before the text is out: what is law, what is only announced, and where we expect the passport to come in. We will update it once the Commission has presented the Act.</description>
+      <author>noreply@regenstudio.world (Yvo Hunink de Paiva)</author>
+      <category>Digital Product Passport</category>
+      <category>Circular Economy</category>
+      <enclosure url="https://www.regenstudio.world/Blogs/circular-economy-act-dpp/Header.webp" type="image/webp" length="240428" />
+    </item>
     <item>
       <title>A passport for a piece of furniture</title>
       <link>https://www.regenstudio.world/blog/richting-een-meubelpaspoort/</link>
@@ -218,16 +229,6 @@
       <category>Digital Identity</category>
       <category>Privacy-by-Design</category>
       <enclosure url="https://www.regenstudio.world/Images/demo-edi-wallet.svg" type="image/svg+xml" length="16042" />
-    </item>
-    <item>
-      <title>Try the Battery Passport Checker: Find Out if You Need a Battery Passport</title>
-      <link>https://www.regenstudio.world/blog/demo-battery-passport/</link>
-      <guid isPermaLink="true">https://www.regenstudio.world/blog/demo-battery-passport/</guid>
-      <pubDate>Mon, 09 Feb 2026 00:00:00 GMT</pubDate>
-      <description>Not sure if your company needs a Battery Passport under EU Regulation 2023/1542? Our interactive checker walks you through the key questions and generates a downloadable PDF report with your obligation status.</description>
-      <author>noreply@regenstudio.world (Yvo Hunink de Paiva)</author>
-      <category>Digital Product Passport</category>
-      <enclosure url="https://www.regenstudio.world/Images/demo-battery-passport.svg" type="image/svg+xml" length="8048" />
     </item>
   </channel>
 </rss>

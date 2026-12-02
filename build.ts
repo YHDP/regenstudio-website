@@ -133,7 +133,7 @@ const CATEGORY_COLORS: Record<string, string> = {
 // --- Utility ---
 
 function calcReadingTime(html: string): number {
-  const text = html.replace(/<[^>]*>/g, "");
+  const text = html.replace(/<(style|script|template)\b[\s\S]*?<\/\1>/gi, "").replace(/<[^>]*>/g, "");
   const words = text.trim().split(/\s+/).length;
   return Math.max(1, Math.ceil(words / 230));
 }
