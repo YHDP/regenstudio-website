@@ -476,7 +476,7 @@
     </div>
     <h1>Privacy Policy</h1>
     <p class="privacy-hero__sub">How we handle your data — transparently, minimally, and with respect.</p>
-    <p class="privacy-hero__updated">Last updated: <time datetime="2026-11-25">25 November 2026</time></p>
+    <p class="privacy-hero__updated">Last updated: <time datetime="2026-12-06">6 December 2026</time></p>
   </section>
 
   <!-- TL;DR -->
@@ -558,10 +558,13 @@
 
       <p><strong>Demo access requests and magic links</strong> (demos.regenstudio.world)</p>
       <ul>
-        <li>Your email address</li>
-        <li>A cryptographic hash of the access token (the raw token is never stored server-side)</li>
+        <li>Your email address and the demo you asked for</li>
+        <li>A cryptographic hash of the one-time access token (the raw token is never stored server-side)</li>
+        <li>When you use the link: the time of use and a hash of your IP address (not the address itself)</li>
       </ul>
-      <p>Purpose: to verify your identity and grant demo access. Legal basis: <strong>performance of a contract</strong> (GDPR Art. 6(1)(b) / LGPD Art. 7(V)).</p>
+      <p>We send the link to your email address through Lettermint (EU). It works once and expires after 15 minutes. The link record, including the IP hash, is deleted automatically 7 days after the link expires. We also keep a copy of your request (email address, demo and the access page you came from) as a contact record, so our team can follow up with you. That record is deleted after 90 days. Our team receives a notification email with your email address and the demo; it follows the rule for team notification emails under Data retention. We send at most three links per email address per hour.</p>
+      <p>The access forms of AviSonar and the Footprint Manager also use the anti-spam measures described above. On those two forms we count requests per hour against a one-way hash of your IP address combined with the current date. That counter is deleted after 24 hours, and the raw IP is never stored.</p>
+      <p>Purpose: to send you the access link and to follow up on your interest in the demo. Legal basis: <strong>performance of a contract</strong> at your request (GDPR Art. 6(1)(b) / LGPD Art. 7(V)) for sending the link, and <strong>legitimate interest</strong> (GDPR Art. 6(1)(f) / LGPD Art. 10) for keeping your request as a contact record, notifying our team, the IP hash stored when you use the link, and the counter against abuse.</p>
 
       <p><strong>Report purchases</strong> (demos.regenstudio.world/cpr-dpp-tracker)</p>
       <ul>
