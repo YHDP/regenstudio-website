@@ -102,8 +102,14 @@ if [ -n "$BUILD_DIRT" ]; then
 fi
 
 echo "  assistant: deploying site-assistant..."
-if ! supabase functions deploy site-assistant --no-verify-jwt >/dev/null 2>&1; then
+# --yes: Supabase CLI 3.x refuses every hosted change without a terminal ("Confirmation
+# required: Deploy 1 Function(s)"), and a pre-push hook never has one, because its stdin is
+# git's ref list. Installed 14 Dec 2026, it refused the Desk push of that day. The push itself
+# is the approval for this deploy, so the confirmation is given here. The CLI's own output is
+# kept and shown on failure; discarding it is what hid that refusal.
+if ! DEPLOY_OUT=$(supabase functions deploy site-assistant --no-verify-jwt --yes 2>&1); then
   echo -e "${RED}  assistant: DEPLOY FAILED${NC}"
+  echo "$DEPLOY_OUT" | sed -e 's/\x1b\[[0-9;]*m//g' -e '/^[[:space:]]*$/d' | tail -6 | sed 's/^/      /'
   echo -e "${YELLOW}  Check network and 'supabase login'. Pushing now would put content live${NC}"
   echo -e "${YELLOW}  that the assistant cannot see. To push anyway:${NC}"
   echo -e "${YELLOW}      SKIP_ASSISTANT_DEPLOY=1 git push${NC}"
