@@ -1,0 +1,47 @@
+/* AviSonar post: figures, the demo card, the Footprint Manager aside and the Shannon chart. */
+.av-fig { margin:28px 0; }
+.av-fig img { display:block; width:100%; height:auto; border-radius:10px; border:1px solid #e1e7ea; box-sizing:border-box; }
+.av-fig img + img { margin-top:14px; }
+.av-fig figcaption { font-size:0.85rem; line-height:1.5; color:#475259; margin:8px 2px 0; }
+.av-credit { font-size:0.85rem; line-height:1.5; color:#475259; margin-top:28px; }
+
+/* Demo card: navy like the hero, the polygon parrot bleeding in from the right. */
+.av-demo { position:relative; display:grid; grid-template-columns:1.45fr 1fr; align-items:stretch; margin:32px 0; border-radius:18px; overflow:hidden; background:#13293d; color:#fff; box-shadow:0 10px 30px rgba(10,24,40,.18); }
+.av-demo__body { position:relative; z-index:1; padding:30px 8px 30px 32px; display:flex; flex-direction:column; justify-content:center; }
+.av-demo__title { font-family:inherit; font-size:1.45rem; line-height:1.25; font-weight:700; color:#fff; margin:0 0 10px; }
+.av-demo__text { color:#cfe0ea; margin:0 0 20px; line-height:1.55; }
+.av-demo__art { display:block; width:100%; height:100%; min-height:230px; object-fit:cover; object-position:30% 40%; -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 28%); mask-image:linear-gradient(90deg,transparent 0,#000 28%); }
+.av-demo__btns { display:flex; gap:10px; flex-wrap:wrap; }
+.av-demo__btns a { display:inline-block; padding:10px 18px; border-radius:999px; font-weight:600; font-size:0.92rem; text-decoration:none; }
+.av-demo__btns .av-demo__primary { background:#65DD35; color:#0b2033 !important; }
+.av-demo__btns .av-demo__secondary { border:1px solid #8fb3c7; color:#fff !important; }
+@media (max-width:640px) {
+  .av-demo { grid-template-columns:1fr; }
+  .av-demo__art { order:-1; height:170px; min-height:0; object-position:40% 30%; -webkit-mask-image:linear-gradient(180deg,#000 60%,transparent 100%); mask-image:linear-gradient(180deg,#000 60%,transparent 100%); }
+  .av-demo__body { padding:4px 22px 24px; }
+}
+
+/* Footprint Manager: a small light aside in the text, set apart from the AviSonar card by colour and size. */
+.av-fm { float:right; width:250px; margin:4px 0 14px 24px; padding:16px 18px; border:1px solid #9fd3df; border-radius:12px; background:#fff; font-size:0.9rem; line-height:1.5; }
+.av-fm__name { margin:0 0 6px; font-weight:700; color:#00728b; letter-spacing:.01em; }
+.av-fm__name::before { content:""; display:inline-block; width:0; height:0; margin-right:8px; border-left:6px solid transparent; border-right:6px solid transparent; border-bottom:10px solid #FFA92D; vertical-align:1px; }
+.av-fm__text { margin:0 0 10px; color:#33424a; }
+.av-fm__link { color:#00728b; font-weight:600; }
+@media (max-width:640px) { .av-fm { float:none; width:auto; margin:20px 0; } }
+
+/* Shannon chart */
+.av-fig--chart { padding:18px 10px 6px; border:1px solid #e1e7ea; border-radius:12px; }
+.av-chart { display:block; width:100%; height:auto; font-family:inherit; }
+.av-chart__grid { stroke:#e3e8eb; stroke-width:1; }
+.av-chart__tick, .av-chart__sp { fill:#5b6870; font-size:14px; }
+.av-chart__day { fill:#1f2a30; font-size:15px; font-weight:600; }
+.av-chart__line { fill:none; stroke:#006d38; stroke-width:2.5; stroke-linejoin:round; }
+.av-chart__dot { fill:#006d38; stroke:#fff; stroke-width:2; }
+.av-chart__pt:hover .av-chart__dot { r:7; }
+.av-chart__val { fill:#1f2a30; font-size:15px; font-weight:700; }
+@media (max-width:640px) {
+  .av-chart__tick { font-size:19px; }
+  .av-chart__day { font-size:19px; }
+  .av-chart__val { font-size:20px; }
+  .av-chart__sp { display:none; }
+}

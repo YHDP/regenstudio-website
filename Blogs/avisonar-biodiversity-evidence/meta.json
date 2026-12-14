@@ -1,12 +1,12 @@
 {
-  "title": "Listening for biodiversity — AviSonar makes ecosystem health a measurable ESG proxy",
+  "title": "AviSonar: Listening for Biodiversity",
   "slug": "avisonar-biodiversity-evidence",
-  "subtitle": "Carbon disclosure has audit-grade discipline. Biodiversity is the harder half. AviSonar listens — and delivers measured, longitudinal, site-level evidence with the traceability auditors expect of any ESG figure.",
+  "subtitle": "A complete biodiversity measurement system built around the bird-recognition models, BirdNET, that people know from their favourite bird app: record on site, check every detection, and follow a site season by season.",
   "author": {
     "name": "Yvo Hunink de Paiva",
     "role": "Regenerative Innovation Design"
   },
-  "date": "2026-05-05",
+  "date": "2026-12-04",
   "categories": [
     "Biodiversity",
     "Innovation Services"
@@ -20,15 +20,14 @@
     "TNFD",
     "BirdNET",
     "construction-materials",
-    "passive-acoustic-monitoring",
-    "audit-grade-data"
+    "passive-acoustic-monitoring"
   ],
-  "featuredImage": "",
-  "featuredImageAlt": "AviSonar — passive acoustic monitoring as ESG-grade biodiversity evidence",
-  "excerpt": "ESG, CSRD, CSDDD and TNFD frameworks increasingly ask for evidence — not narrative — that operations and supply chains don't degrade the ecosystems they sit in. Bird species richness is one of ecology's most established ecosystem-health proxies. AviSonar listens for them, continuously, locally, and turns the recordings into audit-grade data.",
-  "published": false,
+  "featuredImage": "hero.webp",
+  "featuredImageAlt": "A scarlet macaw built from coloured triangles, with wavy lines of small brand triangles flowing from its beak like sound waves",
+  "excerpt": "Beyond an app on your phone that tells you what you are hearing, AviSonar is a measurement system built on the same BirdNET models: it records on site, marks machinery noise and has a person check the detections. The basis is free for researchers and NGOs. A new model version now allows commercial use, which gives us the chance to develop AviSonar fully into a product for organisations that want to report on biodiversity indicators. We are looking for pilot partners to do this with.",
+  "published": true,
   "review": {
-    "text": "draft",
-    "assets": "draft"
+    "text": "approved",
+    "assets": "approved"
   }
 }

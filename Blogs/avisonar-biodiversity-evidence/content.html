@@ -1,55 +1,140 @@
-<h2>The half you can't yet quantify</h2>
+<link rel="stylesheet" href="Blogs/avisonar-biodiversity-evidence/post.css">
 
-<p>Carbon accounting is settled. Tonnes of CO₂e, factor-versioned, range-bracketed, audit-traceable — the discipline is mature enough that an auditor knows what to ask for and a sustainability lead knows how to deliver it.</p>
+<div class="av-demo">
+  <div class="av-demo__body">
+    <p class="av-demo__title">Try the AviSonar demo</p>
+    <p class="av-demo__text">Open the dashboard, filter the calls and look at the analytics. No account and no password.</p>
+    <div class="av-demo__btns">
+      <a class="av-demo__primary" href="https://demos.regenstudio.world/avisonar/">Open the demo</a>
+      <a class="av-demo__secondary" href="mailto:info@regenstudio.world?subject=AviSonar">Email info@regenstudio.world</a>
+    </div>
+  </div>
+  <img class="av-demo__art" src="Blogs/avisonar-biodiversity-evidence/demo-card.webp" alt="" width="880" height="560" loading="lazy">
+</div>
 
-<p>Biodiversity impact is the harder half. ESG, CSRD, CSDDD and TNFD frameworks increasingly ask for <em>evidence</em> — not narrative — that operations and supply chains don't degrade the ecosystems they sit in. For building-materials value chains, that question lands hard: forestry sourcing, quarry footprints, site-development impact, post-construction recovery. And most current biodiversity disclosures fall into one of two categories — static <em>"is the site within X km of a Natura 2000 area?"</em> or narrative <em>"we work with local stakeholders to protect biodiversity."</em></p>
+<p>Bird apps are nice on a walk. You hold up your phone and learn what is singing around you. They are hardly a tool for dedicated measurement, and they say little about biodiversity, least of all about how it changes at one site over time. An app gives you a name. It does not give you a checked record from a fixed microphone that you can compare between this spring and the next.</p>
 
-<p>Neither produces measured, longitudinal, site-specific evidence. Neither tells you whether the site is becoming more or less biodiverse over time.</p>
+<p>Your carbon number has a method, a factor version and a range. Your biodiversity disclosure probably says how close each site lies to a protected area or a <a href="https://www.keybiodiversityareas.org/">Key Biodiversity Area</a>, looked up in a map such as the <a href="https://www.protectedplanet.net/en/thematic-areas/wdpa">World Database on Protected Areas</a>. That location metric is useful, and <a href="https://eur-lex.europa.eu/eli/reg_del/2023/2772/oj">ESRS E4</a> asks for it where biodiversity is material. It says nothing about whether the site itself is gaining or losing life.</p>
 
-<h2>Birds as a recognised proxy</h2>
+<p>AviSonar is our prototype for that second question: a complete system that records birdsong on site, identifies the species with the BirdNET models behind the apps people know, and collects checked detections that, over several seasons, can show a trend.</p>
 
-<p>Avian species richness has been used as an ecosystem-health indicator across decades of conservation biology. Birds occupy multiple trophic levels, respond rapidly to land-use change, and are observable without invasive sampling. Standard diversity indices — Shannon, species accumulation, IUCN-weighted richness — are well understood by ecologists and increasingly by sustainability auditors.</p>
+<p>The basis is free to use for researchers and NGOs. A new BirdNET model version now allows commercial use. That gives us the chance to develop AviSonar fully into a product for organisations that want to report on biodiversity indicators, and we are looking for pilot partners to do this with.</p>
 
-<p>This isn't a novel methodology. It's a non-invasive, scalable application of established ecological monitoring.</p>
+<figure class="av-fig">
+  <img src="Blogs/avisonar-biodiversity-evidence/shot-species-today.webp" alt="The AviSonar dashboard table of today's species, sorted by the time each was last heard, with calls, model confidence and how many detections are verified or still unverified" width="1214" height="866" loading="lazy">
+  <img src="Blogs/avisonar-biodiversity-evidence/shot-species-robin.webp" alt="The AviSonar species profile of the European Robin, with a photo of a robin on a bare branch: 26 encounters, 38 calls, 91 percent average confidence, first and last seen dates, peak hour 08:00 and an hourly activity profile" width="1280" height="1230" loading="lazy">
+  <figcaption>Above, today's species in the demo, the most recently heard first. Below, the page that opens when you click the top one, the European Robin: when it was first and last heard, how sure the model was, and at what hours it sings. Robin photo: Alexis Lours, <a href="https://commons.wikimedia.org/wiki/File:European_robin_Cr%C3%A9teil_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and placed in the screenshot by Regen Studio.</figcaption>
+</figure>
 
-<h2>How AviSonar works</h2>
+<h2>Why birds</h2>
 
-<p><strong>AviSonar</strong> listens for birds continuously, on-device. It identifies species via <a href="https://github.com/birdnet-team/BirdNET-Analyzer">BirdNET-Analyzer</a> — Cornell Lab's open species models — applies IUCN Red List status across 249 species, and surfaces site-level analytics: heatmaps, accumulation curves, frequency calendars, Shannon diversity, species comparison.</p>
+<p>Birds are among the most used indicators of ecosystem condition. Eurostat tracks a <a href="https://ec.europa.eu/eurostat/databrowser/view/sdg_15_60/default/table">common bird index</a> as one of the EU's official sustainable-development indicators, and <a href="https://www.sovon.nl/">Sovon</a> publishes the Dutch counts every year. Birds occupy several trophic levels, react within a few seasons to changes in land use, and can be heard without trapping or disturbing anything. A recorder can listen every morning of a campaign, which few survey budgets allow.</p>
 
-<p>Local-first by design: no account, no cloud, no data leaves the device. Crucially, AviSonar ships with extensive verification tooling — a human can confirm or reject each detection, turning raw audio recognition into validated, verifiable data. A laptop and a simple microphone become a bird sensor in minutes; planned Raspberry Pi support will let multiple sensors blanket large or hard-to-reach sites simultaneously.</p>
+<p>Whether you report under ESRS E4, the voluntary <a href="https://www.efrag.org/en/smes-and-sustainability-reporting">VSME</a> standard or a customer's or lender's questionnaire in <a href="https://tnfd.global/">TNFD</a> style, the question about the state of nature on your own site is the same. Bird recordings are one way to answer it with data from the site itself.</p>
 
-<h2>Same discipline as your carbon numbers</h2>
+<h2>What AviSonar does today</h2>
 
-<p>AviSonar's records carry the same audit discipline the <a href="https://www.regenstudio.world/blog/calculating-our-own-footprint">Regen CO₂ Footprint Manager</a> applies to carbon:</p>
+<p>While it runs, AviSonar listens continuously and recognises species on the device with <a href="https://github.com/birdnet-team/BirdNET-Analyzer">BirdNET</a>, a joint project of the <a href="https://www.birds.cornell.edu/ccb/">K. Lisa Yang Center for Conservation Bioacoustics</a> at the <a href="https://www.birds.cornell.edu/home/">Cornell Lab of Ornithology</a> and <a href="https://www.tu-chemnitz.de/index.html.en">Chemnitz University of Technology</a>. A second model, <a href="https://www.kaggle.com/models/google/yamnet">YAMNet</a>, marks detections that sound like traffic, machinery or other urban noise. Noise produces false detections, and an unchecked list overstates how many species are there.</p>
 
-<ul>
-  <li>Numbers come with <strong>confidence ranges</strong>, not false precision.</li>
-  <li>Calculations are <strong>reproducible</strong> — re-run them in three years and get the same answer.</li>
-  <li>Sites <strong>aggregate cleanly</strong> into portfolio totals.</li>
-  <li>The <strong>original audio sits attached</strong> to every record, so an auditor can verify any figure end-to-end.</li>
-</ul>
+<p>A person then works through the detections in a keyboard-driven labelling view: confirm, reject with a reason, or correct the species, with a spectrogram and reference recordings from <a href="https://xeno-canto.org/">Xeno-Canto</a> alongside. The call list can be filtered on the noise mark and the model's confidence, so a reviewer can find the doubtful calls first. A detection becomes verified only when a person marks it, one at a time or in a batch, and unchecked detections stay labelled as unchecked. Each detection keeps its audio clip and confidence score, so anyone checking a figure later can listen to the call behind it. Daily observation reports add the weather and the number of calls and separate bouts of calling per species.</p>
 
-<p>The biodiversity-disclosure field itself — TNFD, CSRD ESRS-E4, SBTN, EU-Taxonomy "do no significant harm" — is still maturing, and assurance methodology is being built in real time. AviSonar doesn't settle which framework you follow. It gives you measured, longitudinal, site-level data with the traceability discipline assurance providers expect of any ESG figure — so when your framework and your auditor ask for evidence, you have it.</p>
+<figure class="av-fig">
+  <img src="Blogs/avisonar-biodiversity-evidence/shot-calls.webp" alt="The AviSonar calls registry with filters for species, status, model confidence and noise, and a table of detected calls with audio players" width="1600" height="1267" loading="lazy">
+  <figcaption>The calls registry. Every detection can be filtered on species, status, BirdNET confidence and the noise score, and played back.</figcaption>
+</figure>
 
-<h2>Where it lands in a building-materials value chain</h2>
+<p>On top of the checked detections, AviSonar shows the <a href="https://www.iucnredlist.org/">IUCN Red List</a> status of 249 species and a set of site analytics: heatmaps, species-accumulation curves, frequency calendars and the Shannon diversity of the detection activity. Because detections measure calling, the Shannon figure describes how evenly the calling is spread across species, which is a proxy for diversity and a useful one when it is followed over time at the same spot.</p>
 
-<ul>
-  <li><strong>Forestry and timber sourcing</strong> — baseline biodiversity at and near concession boundaries, year-on-year delta.</li>
-  <li><strong>Quarries, aggregate and mining sites</strong> — pre-/during-/post-extraction monitoring.</li>
-  <li><strong>Production sites</strong> — perimeter and surrounding-land biodiversity as part of site-level disclosure.</li>
-  <li><strong>Construction-impact sites</strong> — pre-/post-construction comparison, recovery curve over years.</li>
-  <li><strong>Reference sites</strong> — undisturbed control points for like-for-like comparison.</li>
-  <li><strong>Effect of interventions</strong> — measure whether your planting, insect-hotel, or greenery-policy initiatives actually shift the species count over time.</li>
-</ul>
+<figure class="av-fig av-fig--chart">
+<svg class="av-chart" viewBox="0 0 600 290" role="img" aria-labelledby="av-sh-t av-sh-d" xmlns="http://www.w3.org/2000/svg">
+<title id="av-sh-t">Shannon diversity per day in the AviSonar demo</title>
+<desc id="av-sh-d">29 Apr: H′ 2.60, 17 species, 28 detections; 30 Apr: H′ 2.03, 8 species, 10 detections; 1 May: H′ 1.97, 8 species, 15 detections; 2 May: H′ 2.27, 11 species, 21 detections; 3 May: H′ 2.00, 11 species, 19 detections; 4 May: H′ 2.87, 20 species, 32 detections; 5 May: H′ 2.74, 21 species, 46 detections</desc>
+<line x1="56" x2="564" y1="216.0" y2="216.0" class="av-chart__grid"/>
+<text x="48" y="221.0" text-anchor="end" class="av-chart__tick">1.5</text>
+<line x1="56" x2="564" y1="156.0" y2="156.0" class="av-chart__grid"/>
+<text x="48" y="161.0" text-anchor="end" class="av-chart__tick">2.0</text>
+<line x1="56" x2="564" y1="96.0" y2="96.0" class="av-chart__grid"/>
+<text x="48" y="101.0" text-anchor="end" class="av-chart__tick">2.5</text>
+<line x1="56" x2="564" y1="36.0" y2="36.0" class="av-chart__grid"/>
+<text x="48" y="41.0" text-anchor="end" class="av-chart__tick">3.0</text>
+<text x="48" y="16" text-anchor="end" class="av-chart__tick">H′</text>
+<polyline class="av-chart__line" points="70.0,84.0 150.0,152.4 230.0,159.6 310.0,123.6 390.0,156.0 470.0,51.6 550.0,67.2"/>
+<g class="av-chart__pt"><title>29 Apr: H′ 2.60, 17 species, 28 detections</title><circle cx="70.0" cy="84.0" r="14" fill="transparent"/><circle cx="70.0" cy="84.0" r="5" class="av-chart__dot"/></g>
+<text x="70.0" y="246" text-anchor="middle" class="av-chart__day">29 Apr</text>
+<text x="70.0" y="268" text-anchor="middle" class="av-chart__sp">17 species</text>
+<g class="av-chart__pt"><title>30 Apr: H′ 2.03, 8 species, 10 detections</title><circle cx="150.0" cy="152.4" r="14" fill="transparent"/><circle cx="150.0" cy="152.4" r="5" class="av-chart__dot"/></g>
+<text x="150.0" y="246" text-anchor="middle" class="av-chart__day">30 Apr</text>
+<text x="150.0" y="268" text-anchor="middle" class="av-chart__sp">8 species</text>
+<g class="av-chart__pt"><title>1 May: H′ 1.97, 8 species, 15 detections</title><circle cx="230.0" cy="159.6" r="14" fill="transparent"/><circle cx="230.0" cy="159.6" r="5" class="av-chart__dot"/></g>
+<text x="230.0" y="185.6" text-anchor="middle" class="av-chart__val">1.97</text>
+<text x="230.0" y="246" text-anchor="middle" class="av-chart__day">1 May</text>
+<text x="230.0" y="268" text-anchor="middle" class="av-chart__sp">8 species</text>
+<g class="av-chart__pt"><title>2 May: H′ 2.27, 11 species, 21 detections</title><circle cx="310.0" cy="123.6" r="14" fill="transparent"/><circle cx="310.0" cy="123.6" r="5" class="av-chart__dot"/></g>
+<text x="310.0" y="246" text-anchor="middle" class="av-chart__day">2 May</text>
+<text x="310.0" y="268" text-anchor="middle" class="av-chart__sp">11 species</text>
+<g class="av-chart__pt"><title>3 May: H′ 2.00, 11 species, 19 detections</title><circle cx="390.0" cy="156.0" r="14" fill="transparent"/><circle cx="390.0" cy="156.0" r="5" class="av-chart__dot"/></g>
+<text x="390.0" y="246" text-anchor="middle" class="av-chart__day">3 May</text>
+<text x="390.0" y="268" text-anchor="middle" class="av-chart__sp">11 species</text>
+<g class="av-chart__pt"><title>4 May: H′ 2.87, 20 species, 32 detections</title><circle cx="470.0" cy="51.6" r="14" fill="transparent"/><circle cx="470.0" cy="51.6" r="5" class="av-chart__dot"/></g>
+<text x="470.0" y="37.6" text-anchor="middle" class="av-chart__val">2.87</text>
+<text x="470.0" y="246" text-anchor="middle" class="av-chart__day">4 May</text>
+<text x="470.0" y="268" text-anchor="middle" class="av-chart__sp">20 species</text>
+<g class="av-chart__pt"><title>5 May: H′ 2.74, 21 species, 46 detections</title><circle cx="550.0" cy="67.2" r="14" fill="transparent"/><circle cx="550.0" cy="67.2" r="5" class="av-chart__dot"/></g>
+<text x="550.0" y="246" text-anchor="middle" class="av-chart__day">5 May</text>
+<text x="550.0" y="268" text-anchor="middle" class="av-chart__sp">21 species</text>
+</svg>
+  <figcaption>Shannon diversity (H′) per day in the demo: one week of frozen iNaturalist recordings, 171 detections, computed the way AviSonar computes it. With a few dozen calls a day the figure mostly follows how many species were heard; a trend needs the same microphone over several seasons.</figcaption>
+</figure>
 
-<p>In each case, AviSonar produces the measured trend that the ESG framework asks for, and the auditor can verify.</p>
+<p>Recordings and detections stay on the recording computer, with no account and no cloud storage. Two lookups can go out: the weather from <a href="https://open-meteo.com/">Open-Meteo</a> for the daily report, and reference recordings from Xeno-Canto when you compare a call. That second lookup only runs once you have entered your own Xeno-Canto API key in the settings; without a key, AviSonar does not contact Xeno-Canto at all. The models are downloaded once at installation. Anything else leaves only when you export it.</p>
 
-<h2>Try AviSonar</h2>
+<h2>Where it fits on your sites</h2>
 
-<p>AviSonar is currently in prototype mode for macOS. Species detection runs on BirdNET-Analyzer, released under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 — freely available for research and education. Commercial deployment will be preceded by a commercial-use agreement with the Cornell Lab of Ornithology's BirdNET team.</p>
+<p>The clearest uses are sites where something changes and you want to know what it does to the life around it: a quarry before, during and after extraction, the green perimeter of a production site, a construction site and the years of recovery after it, a farm changing how it manages its land, or a reforestation project that wants to show nature coming back. Each needs a nearby undisturbed reference site, so that a dry spring is not mistaken for the effect of your work. Over several years the same set-up can also show whether a larger intervention, such as a rewilded perimeter or a new hedgerow, changes which birds are present.</p>
 
-<p><strong>Pilot path</strong>: a typical pilot anchors on three site classes — operational (your construction site, quarry, or production area), sourcing-adjacent (near or at the supply origin), and reference (an undisturbed nearby site for like-for-like comparison). One unit per site, linked to a shared dashboard, with monthly delta reports and annual rollup aligned to your CSRD / VSME / annual-report calendar.</p>
+<p>One microphone picks up most songbirds within roughly a hundred metres, less next to machinery and more for loud species. It also picks up speech. In a pilot we place it away from work areas where we can, agree with you how long raw audio is kept, and give the site a short privacy note. That makes AviSonar a site instrument.</p>
 
-<p><strong>See it in action:</strong> <a href="https://demos.regenstudio.world/avisonar/">demos.regenstudio.world/avisonar/</a> — read-only demo built from a curated public-domain dataset (no personal recordings ever leave the device in the real version). Demo password: <code>Givebackmydata</code>.</p>
+<figure class="av-fig">
+  <img src="Blogs/avisonar-biodiversity-evidence/macaws-flight.webp" alt="Two scarlet macaws in flight against a pale sky" width="1600" height="1067" loading="lazy">
+  <figcaption>Scarlet macaws in flight. Photo: <a href="https://www.inaturalist.org/photos/408004141">iNaturalist</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
 
-<p>For early-access conversations or pilot scoping: <a href="mailto:info@regenstudio.world">info@regenstudio.world</a>.</p>
+<h2>Who is AviSonar for?</h2>
+
+<p>First, developers, municipalities and landowners who have to show what happens to nature on a site they build on, manage or restore. For them Regen Studio runs AviSonar as a monitoring service. We place the recorder on the site and set it up for the species of the region and the noise of the place. A person checks the uncertain calls, and you get a species report every month. You get evidence measured on the site itself, without running the equipment yourself.</p>
+
+<aside class="av-fm" aria-label="Footprint Manager">
+  <p class="av-fm__name">Footprint Manager</p>
+  <p class="av-fm__text">Our self-reporting tool for small companies: carbon register and VSME report in one place. Checked bird counts from AviSonar are meant to land here, next to the carbon figures. That import is not built yet.</p>
+  <a class="av-fm__link" href="https://demos.regenstudio.world/footprint-manager/gate.html">Open the demo (link by email)</a>
+</aside>
+
+<p>Second, smaller companies with land that report on biodiversity, under the voluntary VSME standard or ESRS E4. They want figures from their own sites in the same report as their carbon numbers, not in a separate study that nobody links to it.</p>
+
+<p>Third, researchers and NGOs. For them the basis is free to use: they can open the code, see how it works and take it further.</p>
+
+<h2>From prototype to product</h2>
+
+<p>AviSonar is not a finished product yet. It is a prototype in development that has run on several test sites, all from one personal computer, the longest on a seventeenth floor in São Paulo. It can already be hosted on your own computer today and produce checked detection data that you can use in reporting. Its counts measure calling activity, which is related to how many birds are present but is not the same thing, and they compare between seasons only while the microphone, its position and the model settings stay the same. No assurance provider has reviewed its output.</p>
+
+<p>Two steps turn it into a commercial product. The first is the model. AviSonar runs BirdNET 2.4 today, whose model files are licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> and may not be used commercially. <a href="https://doi.org/10.5281/zenodo.24362980">BirdNET+ V3.0</a>, released in November 2026, is licensed <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>, which allows commercial use, and it also recognises frogs, insects and mammals. We are moving AviSonar to it. The second is hardware: we are exploring a recording device based on a <a href="https://www.raspberrypi.com/">Raspberry Pi</a>, so a site can record unattended through the year instead of in campaigns from a Mac. AviSonar uses BirdNET models and is not affiliated with or endorsed by BirdNET or the Cornell Lab. The basis stays free to use for researchers and NGOs.</p>
+
+<h2>Try it</h2>
+
+<p>A read-only demo of AviSonar is open to everyone. It holds frozen bird audio from iNaturalist and none of our own recordings.</p>
+
+<div class="av-demo">
+  <div class="av-demo__body">
+    <p class="av-demo__title">Try the AviSonar demo</p>
+    <p class="av-demo__text">Open the dashboard, filter the calls and look at the analytics. No account and no password.</p>
+    <div class="av-demo__btns">
+      <a class="av-demo__primary" href="https://demos.regenstudio.world/avisonar/">Open the demo</a>
+      <a class="av-demo__secondary" href="mailto:info@regenstudio.world?subject=AviSonar">Email info@regenstudio.world</a>
+    </div>
+  </div>
+  <img class="av-demo__art" src="Blogs/avisonar-biodiversity-evidence/demo-card.webp" alt="" width="880" height="560" loading="lazy">
+</div>
+
+<p>If you look after land near a protected nature area, a farm, a reforestation project, a quarry, a production site or a construction project, or any other place where you want to know what happens to its birds, and want to test this in spring 2027, tell us at <a href="mailto:info@regenstudio.world">info@regenstudio.world</a> which sites you have in mind. A first pilot pairs one site with one undisturbed site nearby, which we choose with you, for a season of recording campaigns. One season gives a baseline and tests the method; a trend needs the same set-up repeated in later seasons. We bring the recorder and do the checking. You give us access, a power socket in a place that can be locked, and an hour with your site manager. You get a method note, the checked detection log with its audio, and the comparison with the reference site. Pilots start once AviSonar runs on BirdNET+ V3.0, and we scope and price each one after a first call. If you build or run field hardware and want to work with us on the Raspberry Pi recorder, write to the same address. The method follows the same habits as our own carbon accounting: every figure linked to its source, here the audio clip, and the limits written next to the numbers.</p>
+
+<p class="av-credit">Hero image: a scarlet macaw generated with Stable Diffusion XL in ComfyUI on our own computer, then re-cut into triangles and given its sound waves by Regen Studio.</p>
