@@ -93,6 +93,20 @@ echo "  assistant: rebuilding index..."
 
 # If the build produced a diff in tracked files, the commit being pushed was incomplete.
 BUILD_DIRT=$(git status --porcelain -- . 2>/dev/null | awk '{print $NF}' || true)
+
+# One exception: build.ts stamps today's UTC date as <lastmod> on the static pages of
+# sitemap.xml, so a push made on a later day than its build commit (from 21:00 in Brazil)
+# always found the sitemap "changed" and was refused, with no output actually missing.
+# A sitemap diff made only of <lastmod> date lines is put back; any other change still blocks.
+if printf '%s\n' "$BUILD_DIRT" | grep -qx 'sitemap.xml'; then
+  SITEMAP_DIFF=$(git diff -U0 -- sitemap.xml 2>/dev/null | grep -E '^[+-]' | grep -vE '^(\+\+\+|---) ' || true)
+  NON_DATE=$(printf '%s\n' "$SITEMAP_DIFF" | grep -vE '^[+-][[:space:]]*<lastmod>[0-9]{4}-[0-9]{2}-[0-9]{2}</lastmod>[[:space:]]*$' | grep -vE '^$' || true)
+  if [ -n "$SITEMAP_DIFF" ] && [ -z "$NON_DATE" ]; then
+    git checkout -q -- sitemap.xml
+    BUILD_DIRT=$(printf '%s\n' "$BUILD_DIRT" | grep -vx 'sitemap.xml' || true)
+  fi
+fi
+
 if [ -n "$BUILD_DIRT" ]; then
   echo -e "${RED}  assistant: refusing to deploy — the build changed tracked files:${NC}"
   echo "$BUILD_DIRT" | sed 's/^/      /' | head -8
