@@ -3,6 +3,11 @@
 # Scans staged commits for suspicious patterns before pushing to remote.
 # To bypass (emergency only): git push --no-verify
 
+# Everything this hook and the scripts it calls print goes to stderr, so the reasons for a
+# refusal reach whoever runs the push (Terminal, the Desk's push runner, a log) whether or
+# not that caller keeps git's stdout. stdin is untouched: it carries git's ref list.
+exec 1>&2
+
 RED='\033[0;31m'
 YELLOW='\033[1;33m'
 GREEN='\033[0;32m'

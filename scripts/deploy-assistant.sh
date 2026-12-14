@@ -116,12 +116,54 @@ if [ -n "$BUILD_DIRT" ]; then
 fi
 
 echo "  assistant: deploying site-assistant..."
+
+# --- deploy from a real copy, never through the symlinks ---------------------------
+# supabase/functions is a symlink into the Proton folder, and in a worktree config.toml and
+# .temp are symlinks too. Supabase CLI 3.6.0 resolves the entrypoint to its real path, finds
+# it outside the project root, logs "Skipping import path outside source root" and uploads a
+# bundle without index.ts ("Entrypoint path does not exist", 400). That refused the Desk push
+# of 14 Dec 2026. So the deploy runs from a throwaway project made of dereferenced copies:
+# config.toml, the project link from .temp, the function, and _shared (index.ts imports
+# ../_shared/timing-safe.ts). Proton sync-conflict copies ("... (# Edit conflict ...#).json")
+# and the deploy stamp are left out; the Proton folder itself is only read.
+DEPLOY_ROOT=$(mktemp -d "${TMPDIR:-/tmp}/site-assistant-deploy.XXXXXX")
+# Physical path: on macOS /var is itself a symlink to /private/var, which is the same trap.
+DEPLOY_ROOT=$(cd "$DEPLOY_ROOT" && pwd -P)
+trap 'rm -rf "$DEPLOY_ROOT"' EXIT
+
+copy_tree() {   # copy_tree SRC DST: regular files only, dereferenced, conflict copies skipped
+  local src="$1" dst="$2"
+  mkdir -p "$dst"
+  (cd "$src" && find -L . -type f \
+      ! -name '*# Edit conflict*' ! -name '.deployed-at-sha' ! -name '.DS_Store' -print0) |
+  while IFS= read -r -d '' f; do
+    mkdir -p "$dst/$(dirname "$f")"
+    cp -L "$src/$f" "$dst/$f"
+  done
+}
+
+mkdir -p "$DEPLOY_ROOT/supabase/.temp" "$DEPLOY_ROOT/supabase/functions"
+cp -L supabase/config.toml "$DEPLOY_ROOT/supabase/config.toml"
+for f in project-ref linked-project.json; do
+  [ -f "supabase/.temp/$f" ] && cp -L "supabase/.temp/$f" "$DEPLOY_ROOT/supabase/.temp/$f"
+done
+copy_tree "$FN_DIR" "$DEPLOY_ROOT/supabase/functions/site-assistant"
+copy_tree "supabase/functions/_shared" "$DEPLOY_ROOT/supabase/functions/_shared"
+
+if [ ! -f "$DEPLOY_ROOT/supabase/functions/site-assistant/index.ts" ] \
+   || [ -n "$(find "$DEPLOY_ROOT" -type l)" ]; then
+  echo -e "${RED}  assistant: DEPLOY FAILED — could not build a clean deploy copy in $DEPLOY_ROOT${NC}"
+  exit 1
+fi
+
 # --yes: Supabase CLI 3.x refuses every hosted change without a terminal ("Confirmation
 # required: Deploy 1 Function(s)"), and a pre-push hook never has one, because its stdin is
 # git's ref list. Installed 14 Dec 2026, it refused the Desk push of that day. The push itself
 # is the approval for this deploy, so the confirmation is given here. The CLI's own output is
 # kept and shown on failure; discarding it is what hid that refusal.
-if ! DEPLOY_OUT=$(supabase functions deploy site-assistant --no-verify-jwt --yes 2>&1); then
+# --use-api: bundle server-side. Without it the CLI tries Docker first, which is not running.
+if ! DEPLOY_OUT=$(cd "$DEPLOY_ROOT" && supabase functions deploy site-assistant \
+      --no-verify-jwt --yes --use-api --workdir "$DEPLOY_ROOT" 2>&1); then
   echo -e "${RED}  assistant: DEPLOY FAILED${NC}"
   echo "$DEPLOY_OUT" | sed -e 's/\x1b\[[0-9;]*m//g' -e '/^[[:space:]]*$/d' | tail -6 | sed 's/^/      /'
   echo -e "${YELLOW}  Check network and 'supabase login'. Pushing now would put content live${NC}"
