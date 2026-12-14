@@ -74,3 +74,12 @@ This project includes the following third-party components:
 - **Copyright:** (c) JetBrains s.r.o.
 - **Source:** https://www.jetbrains.com/lp/mono/
 - **Location:** `assets/fonts/JetBrainsMono-Regular.ttf`, `assets/fonts/jspdf/jetbrains-mono-regular.js`
+
+## European robin photo (Erithacus rubecula)
+
+- **Author:** Alexis Lours (own work, 26 Feb 2022, Créteil, France)
+- **License:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- **Source:** https://commons.wikimedia.org/wiki/File:European_robin_Cr%C3%A9teil_1.jpg
+- **Location:** `Blogs/avisonar-biodiversity-evidence/shot-species-robin.webp`
+- **Changes:** cropped to a square, resized to 362 px, rounded corners, and placed in the species tile of an AviSonar dashboard screenshot. Self-hosted; no runtime call to Wikimedia.
+- **Credit in the post:** the figure caption of the dashboard screenshots in the AviSonar post.
