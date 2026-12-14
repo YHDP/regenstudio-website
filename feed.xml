@@ -5,8 +5,19 @@
     <link>https://www.regenstudio.world/blog.html</link>
     <description>Innovations that regenerate Humans, Cities and Nature.</description>
     <language>en</language>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     <atom:link href="https://www.regenstudio.world/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AviSonar: Listening for Biodiversity</title>
+      <link>https://www.regenstudio.world/blog/avisonar-biodiversity-evidence/</link>
+      <guid isPermaLink="true">https://www.regenstudio.world/blog/avisonar-biodiversity-evidence/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Beyond an app on your phone that tells you what you are hearing, AviSonar is a measurement system built on the same BirdNET models: it records on site, marks machinery noise and has a person check the detections. The basis is free for researchers and NGOs. A new model version now allows commercial use, which gives us the chance to develop AviSonar fully into a product for organisations that want to report on biodiversity indicators. We are looking for pilot partners to do this with.</description>
+      <author>noreply@regenstudio.world (Yvo Hunink de Paiva)</author>
+      <category>Biodiversity</category>
+      <category>Innovation Services</category>
+      <enclosure url="https://www.regenstudio.world/Blogs/avisonar-biodiversity-evidence/hero.webp" type="image/webp" length="122754" />
+    </item>
     <item>
       <title>What the Circular Economy Act is expected to mean for Digital Product Passports</title>
       <link>https://www.regenstudio.world/blog/circular-economy-act-dpp/</link>
@@ -218,17 +229,6 @@
       <author>noreply@regenstudio.world (Yvo Hunink de Paiva)</author>
       <category>Innovation Services</category>
       <enclosure url="https://www.regenstudio.world/Images/demo-ai-tax-ubi.svg" type="image/svg+xml" length="7031" />
-    </item>
-    <item>
-      <title>Try the EDI Wallet Demo: A Privacy-First Digital Identity Wallet</title>
-      <link>https://www.regenstudio.world/blog/demo-edi-wallet/</link>
-      <guid isPermaLink="true">https://www.regenstudio.world/blog/demo-edi-wallet/</guid>
-      <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
-      <description>See a self-sovereign identity wallet in practice. The EDI Wallet demo lets you receive verifiable credentials, store them, and present them with selective disclosure — following the eIDAS 2.0 framework.</description>
-      <author>noreply@regenstudio.world (Yvo Hunink de Paiva)</author>
-      <category>Digital Identity</category>
-      <category>Privacy-by-Design</category>
-      <enclosure url="https://www.regenstudio.world/Images/demo-edi-wallet.svg" type="image/svg+xml" length="16042" />
     </item>
   </channel>
 </rss>
