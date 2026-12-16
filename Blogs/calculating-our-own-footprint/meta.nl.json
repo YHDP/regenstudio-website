@@ -1,12 +1,12 @@
 {
-  "title": "Onze eigen voetafdruk berekenen: de CO₂-inventarisatie van Regen Studio 2025",
+  "title": "Onze CO₂-voetafdruk over 2025",
   "slug": "calculating-our-own-footprint",
-  "subtitle": "8,6 ton, twee intercontinentale vluchten en een reductiehefboom van −40% die we daadwerkelijk kunnen zien",
+  "subtitle": "8,6 ton CO₂e, bijna allemaal van twee retourvluchten. Met het volledige rapport en onze cijfers in de demo.",
   "author": {
     "name": "Yvo Hunink de Paiva",
     "role": "Regenerative Innovation Design"
   },
-  "date": "2026-04-14",
+  "date": "2026-12-15",
   "categories": [
     "Circular Economy"
   ],
@@ -18,9 +18,9 @@
     "esg-reporting",
     "scope-3"
   ],
-  "featuredImage": "../../Images/footprint-manager-preview.svg",
-  "featuredImageAlt": "CO₂-inventarisatie Regen Studio 2025 — Scope 3 gedomineerd door intercontinentale vluchten",
-  "excerpt": "We hebben onze eigen voetafdruk over 2025 gemeten: 8,6 ton CO₂e, waarvan ~95% afkomstig is van twee intercontinentale vluchten tussen São Paulo en Amsterdam. Dit is wat we leerden over het eerlijk doen — als eenmansbedrijf, zonder consultancyfactuur, met een tool die we zelf hebben gebouwd.",
+  "featuredImage": "hero.webp",
+  "featuredImageAlt": "Eén grote voetafdruk van driehoeken: de zool groen, de tenen blauw en goud, met het logo van Regen Studio midden op de zool, uitgespaard uit de driehoeken",
+  "excerpt": "Regen Studio stootte in 2025 ongeveer 8,6 ton CO₂e uit, waarvan bijna 90% van twee retourvluchten tussen São Paulo en Amsterdam. Download het rapport, bekijk onze cijfers in de demo en lees hoe we de uitstoot willen verlagen.",
   "published": false,
   "review": {
     "text": "draft",

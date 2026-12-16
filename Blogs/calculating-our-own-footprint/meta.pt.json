@@ -1,12 +1,12 @@
 {
-  "title": "Calculando Nossa Própria Pegada: O Inventário de Carbono 2025 da Regen Studio",
+  "title": "Nossa pegada de carbono em 2025",
   "slug": "calculating-our-own-footprint",
-  "subtitle": "8,6 toneladas, duas viagens de longa distância e uma alavanca de redução de −40% que conseguimos enxergar",
+  "subtitle": "8,6 toneladas de CO₂e, quase tudo de duas viagens aéreas de ida e volta. Com o relatório completo e nossos números na demonstração.",
   "author": {
     "name": "Yvo Hunink de Paiva",
     "role": "Design de Inovação Regenerativa"
   },
-  "date": "2026-04-14",
+  "date": "2026-12-15",
   "categories": [
     "Circular Economy"
   ],
@@ -18,9 +18,9 @@
     "esg-reporting",
     "scope-3"
   ],
-  "featuredImage": "../../Images/footprint-manager-preview.svg",
-  "featuredImageAlt": "Inventário de carbono 2025 da Regen Studio — Scope 3 dominado por voos de longa distância",
-  "excerpt": "Medimos nossa pegada de carbono de 2025: 8,6 toneladas CO₂e, com ~95% vindos de dois voos de longa distância entre São Paulo e Amsterdam. Aqui está o que aprendemos ao fazer isso de forma honesta — como empresa de uma pessoa, sem fatura de consultoria, usando uma ferramenta que construímos nós mesmos.",
+  "featuredImage": "hero.webp",
+  "featuredImageAlt": "Uma grande pegada feita de triângulos: a sola verde, os dedos azuis e dourados, com o logo da Regen Studio no meio da sola, recortado dos triângulos",
+  "excerpt": "A Regen Studio emitiu cerca de 8,6 toneladas de CO₂e em 2025, quase 90% delas de duas viagens aéreas de ida e volta entre São Paulo e Amsterdam. Baixe o relatório, veja nossos números na demonstração e leia como pretendemos reduzir as emissões.",
   "published": false,
   "review": {
     "text": "draft",

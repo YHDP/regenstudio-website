@@ -1,12 +1,12 @@
 {
-  "title": "Calculating Our Own Footprint: Regen Studio's 2025 Carbon Inventory",
+  "title": "Our carbon footprint for 2025",
   "slug": "calculating-our-own-footprint",
-  "subtitle": "8.6 tonnes, two long-haul flights, and a −40% reduction lever we can actually see",
+  "subtitle": "8.6 tonnes CO₂e, almost all from two return flights. With the full report and our figures in the demo.",
   "author": {
     "name": "Yvo Hunink de Paiva",
     "role": "Regenerative Innovation Design"
   },
-  "date": "2026-04-14",
+  "date": "2026-12-15",
   "categories": [
     "Circular Economy"
   ],
@@ -18,9 +18,9 @@
     "esg-reporting",
     "scope-3"
   ],
-  "featuredImage": "../../Images/footprint-manager-preview.svg",
-  "featuredImageAlt": "Regen Studio 2025 carbon inventory — Scope 3 dominated by long-haul flights",
-  "excerpt": "We measured our own 2025 footprint: 8.6 tonnes CO₂e, with ~95% coming from two long-haul flights between São Paulo and Amsterdam. Here is what we learned about doing this honestly — as a one-person company, without a consultancy invoice, using a tool we built ourselves.",
+  "featuredImage": "hero.webp",
+  "featuredImageAlt": "One large footprint made of triangles: the sole green, the toes blue and gold, with the Regen Studio logo in the middle of the sole, cut out of the triangles",
+  "excerpt": "Regen Studio emitted about 8.6 tonnes CO₂e in 2025, almost 90% of it from two return flights between São Paulo and Amsterdam. Download the report, see our figures in the demo and read how we plan to cut emissions.",
   "published": false,
   "review": {
     "text": "draft",

@@ -1,95 +1,102 @@
-<p>We advise organisations on Digital Product Passports, ESG reporting, and the regulatory infrastructure that will push carbon data into every product sold in Europe. At some point the obvious question landed on our own desk: what is the carbon footprint of <em>Regen Studio</em>?</p>
+<p>We advise organisations on Digital Product Passports, ESG reporting and the regulation that will soon put carbon data into many products on the European market. At some point the obvious question landed on our own desk: what is the carbon footprint of <em>Regen Studio</em>?</p>
 
-<p>This is the first of three posts about that exercise. Here we share the numbers, the choices we made, and the things that surprised us. A <a href="/blog/the-footprint-manager-demo/">follow-up post</a> walks through the tool we built to produce them, and a <a href="/blog/vsme-methodology-explained/">third</a> explains the EFRAG VSME methodology that gives the report its shape.</p>
+<p>This post shares our report for 2025 and what is in it. We made it with the Footprint Manager, a prototype we built for the purpose; how that system works is in <a href="/blog/voluntary-footprint-reporting-system/">a separate post about the system</a>.</p>
 
-<h2>The headline</h2>
-
-<p>In calendar year 2025, Regen Studio BV emitted approximately <strong>8.6 tonnes CO₂e</strong> — with a disclosed uncertainty range of <strong>7.7 to 9.7 tonnes</strong> (5th–95th percentile). That central figure is roughly what an average Dutch adult emits in a single year across their entire life, not just their working hours. For a one-person consulting business it is neither small nor large in isolation; what matters is where it comes from.</p>
-
-<p>The distribution is the real story:</p>
-
-<ul>
-  <li><strong>Scope 3.6 — Business travel: 89.9%</strong> (~7.74 t). Two long-haul flights between São Paulo and Amsterdam account for virtually all of this. Everything else — NL intercity trains, a Nijmegen–Köln car trip, São Paulo Ubers — is rounding.</li>
-  <li><strong>Scope 3.2 — Capital goods: 7.5%</strong> (~650 kg). An iPad and a 32" monitor purchased in 2025, booked at full embodied emissions in the year of purchase.</li>
-  <li><strong>Scope 3.1 — Purchased goods and services: 2.5%</strong> (~212 kg). Seven SaaS subscriptions (160 kg), fifteen logged business meals (37 kg), three paperback books and a photobook (9.5 kg), and one year of paid ChatGPT inference (5 kg).</li>
-  <li><strong>Scope 2 — Electricity: 0.1%</strong> (~12 kg location-based, 12 kg market-based). A 3 m² home office in São Paulo running off a grid that is ~85% renewable hydro and wind.</li>
-  <li><strong>Scope 1 — Direct emissions: 0</strong>. No company vehicles, no on-site combustion.</li>
-</ul>
-
-<p>Two flights. That is the footprint. The rest is a rounding error in comparison.</p>
-
-<h2>Why that concentration is a gift, not a problem</h2>
-
-<p>Most carbon inventories reveal a messy, distributed footprint with no obvious lever: a little bit of heating here, a little bit of commuting there, some purchased goods, some waste, each at 10–20% and all entangled. You end up with a reduction plan that has to address fifteen things at once.</p>
-
-<p>Ours is the opposite. When 90% of your footprint is two plane tickets, your reduction strategy writes itself. We committed to a <strong>−40% reduction by 2027</strong> against the 2025 baseline, and the path to get there is simply: consolidate trips (one round-trip per year instead of two), and complete the <a href="/blog/planting-regen-roots-in-brazil/">planned 2026 emigration</a> from the Netherlands to Brazil — which flips the direction of travel and reduces the annual frequency structurally, not through willpower.</p>
-
-<p>This is what "material topic" means in VSME terminology: climate change is material for us because a single category dominates; water, biodiversity, waste, and workforce topics are <em>not material</em> with written bases appropriate to a one-FTE home-office operation. Writing "not material" for ten pages of topics felt strange at first — then it felt honest. We are not a factory.</p>
-
-<h2>What we chose to count, and what we chose not to</h2>
-
-<p>Every carbon inventory is a series of choices. Here are ours:</p>
-
-<h3>Dual Scope 2 reporting</h3>
-<p>For electricity we reported both <strong>location-based</strong> (what the local grid emits on average) and <strong>market-based</strong> (what our specific supplier contract emits). Brazil has no formal residual-mix system in the AIB sense, so per GHG Protocol Scope 2 Guidance we use the location-based grid average as the market-based figure as well. No greenwashing by claiming 100% renewable through a contractual instrument we do not actually hold.</p>
-
-<h3>Flights with radiative forcing</h3>
-<p>Aviation emissions are reported with <strong>RFI (radiative forcing index)</strong> included — a ~1.9× multiplier on fuel-combustion CO₂ to account for contrail and high-altitude NOx effects. Skipping RFI would have shaved ~3.7 tonnes off the headline. We think that would be dishonest; the science is settled enough to include it.</p>
-
-<h3>Capital goods at full embodied emissions, in year of purchase</h3>
-<p>The iPad and the monitor are booked at their full embodied carbon in 2025, the year we bought them. Some standards would amortise them across a useful life of 4–7 years. We chose not to, because it inflates future years and understates the purchase decision. When you buy new hardware, you buy new emissions.</p>
-
-<h3>Uncertainty as ranges, not points</h3>
-<p>Every row in our register carries a 5th–95th percentile range. The total rolls up as a log-space uncertainty propagation (IPCC Tier-1 method), which is why the range is asymmetric around the central estimate. We refuse to print "8.61 tonnes" as if we measured it on a scale. The range <em>is</em> the number.</p>
-
-<h3>What we excluded</h3>
-<p>Personal (non-business) travel and expenses — those are not the company's emissions, they are the director's. Offsets and Renewable Energy Certificates — we did not retire any in 2025, and if we ever do, they will be disclosed <em>alongside</em> Scope 1/2/3 totals, not netted out of them. Consistent with GHG Protocol convention.</p>
-
-<h2>Factor provenance: the part nobody talks about</h2>
-
-<p>An emission factor is where ideology sneaks into "neutral" reports. A carbon footprint is the product of activity data (how many kWh, how many kilometres, how many meals) and an emission factor (kg CO₂e per unit). Activity data is usually defensible — you have a receipt or a meter reading. Factors are where people quietly pick the number that flatters them.</p>
-
-<p>So we did two things:</p>
-
-<ol>
-  <li><strong>Every factor is sourced and dated</strong>, with a quality rating and a link back to its origin document. If the figure is from DEFRA 2024, it says DEFRA 2024. If it is from an IEA grid emission factor, it says so. If a factor has no good source, we either do not use it or we flag the entry as uncertain.</li>
-  <li><strong>Every calculation run is hashed.</strong> The SHA-256 of the full factor set at the moment of calculation is stored with the run. If a factor gets updated next year, past reports remain reproducible — re-running the 2025 calculation with the 2025 factor hash gives the same answer. This is boring infrastructure, but it is the thing that turns "we think we emitted ~X" into "we calculated X, and here is the audit receipt".</li>
-</ol>
-
-<h2>What surprised us</h2>
-
-<p><strong>SaaS subscriptions were bigger than expected.</strong> 160 kg from seven recurring services — Adobe, Microsoft 365, Odido ISP, Proton, Whereby, Monday.com, Wix — is ~2% of the total. Not large in absolute terms, but large relative to how invisible they are. Nobody thinks of their Adobe subscription as a carbon cost. The server does.</p>
-
-<p><strong>AI inference was smaller than expected.</strong> A full year of ChatGPT Plus at ~10 prompts/day: 5 kg. For reference, that is roughly one beef hamburger. The "AI is boiling the oceans" framing is mostly model-training energy, not inference-per-user. As a rule of thumb, a day of heavy chatbot use emits less than a single drive to the supermarket. This does not let the AI industry off the hook — data-centre buildout is real — but it should recalibrate where the individual-user guilt signal belongs.</p>
-
-<p><strong>Meals are rounding.</strong> Fifteen logged business meals across the year: 37 kg. The 2× burger night in Leiden (10 kg) was the largest single meal row and still less than 0.15% of the annual total. You cannot eat your way out of a flight-dominated footprint.</p>
-
-<p><strong>The 3 m² home office is practically carbon-free.</strong> 150 kWh on the Brazilian grid = 12 kg. A light bulb of the total footprint. This will look different when we have an employee in the Netherlands running a laptop on gas-backed grid electricity in winter.</p>
-
-<h2>What this number is, and is not</h2>
-
-<p>This is <strong>voluntary disclosure</strong>. Regen Studio BV is far below the post-Omnibus CSRD thresholds (1,000+ employees <em>and</em> €450M+ turnover). We are not legally obligated to report anything. We did it because:</p>
-
-<ul>
-  <li>We advise clients on DPP and ESG infrastructure. It would be strange not to know our own number.</li>
-  <li>Counterparty ESG questionnaires from larger clients increasingly ask for supplier-level Scope 1/2/3 data. Having a VSME-aligned answer ready beats scrambling.</li>
-  <li>The <a href="https://www.efrag.org/" rel="noopener" target="_blank">EFRAG Voluntary SME Standard</a> is the right shape of disclosure for small companies — it is proportionate, it is respected, and it is what the market is converging on.</li>
-</ul>
-
-<p>This is <strong>not</strong> a claim of climate leadership, carbon neutrality, net zero, or offsetting. It is a measurement. Measurement is the first step; everything else (reduction targets, supplier pressure, product redesign) depends on having an honest baseline to compare against.</p>
-
-<div style="background: linear-gradient(135deg, #006d38 0%, #009BBB 100%); border-radius: 16px; padding: 40px; text-align: center; margin: 40px 0;">
-  <p style="color: #AFF9D7; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; font-weight: 600;">Browse the full inventory</p>
-  <p style="color: #FFFFFF; font-size: 1.4rem; font-weight: 700; margin-bottom: 12px; line-height: 1.3;">See every row, every factor, every hash</p>
-  <p style="color: #D1FAE5; font-size: 1rem; margin-bottom: 24px; line-height: 1.6;">The underlying 34-row activity register is browsable in the Footprint Manager demo — including the inline-XBRL tagged disclosures, the pathway chart, and the full methodology.</p>
-  <a href="https://demos.regenstudio.world/footprint-manager/gate.html" style="display: inline-block; background: #FFFFFF; color: #006d38; font-weight: 700; font-size: 1rem; padding: 14px 32px; border-radius: 8px; text-decoration: none;">Open the Footprint Manager Demo &rarr;</a>
+<div style="margin:28px 0;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;background:#ffffff;">
+  <div style="display:flex;flex-wrap:wrap;background:#f1f5f9;">
+    <a href="Blogs/calculating-our-own-footprint/regen-studio-footprint-2025.pdf" download style="flex:1 1 260px;min-width:0;height:300px;padding:24px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;"><img loading="lazy" src="Blogs/calculating-our-own-footprint/report-title-page.webp" alt="Title page of the report Carbon Footprint Regen Studio 2025" style="display:block;max-width:100%;height:100%;width:auto;object-fit:contain;border:1px solid #e2e8f0;box-shadow:0 6px 18px rgba(36,54,68,0.18);"></a>
+    <a href="https://demos.regenstudio.world/footprint-manager/index.html" style="flex:1 1 260px;min-width:0;height:300px;padding:24px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;"><img loading="lazy" src="Blogs/calculating-our-own-footprint/fm-title-page.webp" alt="Start page of the Regen CO₂ Footprint Manager: Your annual carbon footprint, properly accounted" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:6px;border:1px solid #e2e8f0;box-shadow:0 6px 18px rgba(36,54,68,0.18);"></a>
+  </div>
+  <div style="padding:20px 24px 24px;border-top:1px solid #e2e8f0;">
+    <p style="margin:0 0 6px;font-size:1.15rem;font-weight:700;color:#243644;">Carbon footprint report Regen Studio 2025</p>
+    <p style="margin:0 0 18px;color:#334155;font-size:0.95rem;">18 pages, in English: totals per scope, all 34 rows of the register, every emission factor with its source and quality rating, and the voluntary SME disclosures (<a href="https://www.efrag.org/en/smes-and-sustainability-reporting" rel="noopener" target="_blank">VSME</a>). The same figures are in the demo, in the system we calculated them with. The 2025 period is still open, so a row can change if a receipt turns up.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;">
+      <a href="Blogs/calculating-our-own-footprint/regen-studio-footprint-2025.pdf" download style="flex:1 1 240px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;min-height:48px;background:#006d38;color:#FFFFFF;border:2px solid #006d38;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;text-align:center;">Download the report (PDF, 1.0 MB)</a>
+      <a href="https://demos.regenstudio.world/footprint-manager/report.html" style="flex:1 1 240px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;min-height:48px;background:#ffffff;color:#006d38;border:2px solid #006d38;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;text-align:center;">See our footprint in the demo</a>
+    </div>
+  </div>
 </div>
 
-<h2>What comes next</h2>
+<h2>Our 2025 results</h2>
 
-<p>2026 will be a different year. The emigration, a probable TruPASS project start, DPP consulting voucher work, possibly a second FTE. The emissions will change shape — less flying, more distributed compute, maybe a Brazilian office with an air-conditioning row that we currently do not have. The point of building the tool (which is what the <a href="/blog/the-footprint-manager-demo/">next post</a> is about) was precisely so that 2026 and beyond take hours to report, not weeks.</p>
+<p>In calendar year 2025, Regen Studio BV emitted approximately <strong>8.6 tonnes CO₂e</strong>, with a range of <strong>7.7 to 9.7 tonnes</strong>. Almost all of it comes from one source.</p>
 
-<p>And the VSME methodology that organises all of this — Basic module, Comprehensive module, material topics, dual Scope 2, energy mix, intensity ratios, transition plans — is worth explaining in its own right. That is <a href="/blog/vsme-methodology-explained/">the third post</a>.</p>
+<p>The figures follow the <a href="https://ghgprotocol.org/" rel="noopener" target="_blank">GHG Protocol</a>, which sorts emissions into three scopes: scope 1 is fuel a company burns itself, scope 2 is the electricity it buys, and scope 3 is everything else it pays for, from flights to laptops. Scope 3 has fifteen categories; below, 3.6 is business travel, 3.2 capital goods and 3.1 purchased goods and services. CO₂e means all greenhouse gases converted to the warming effect of CO₂.</p>
+
+<figure style="margin:20px 0 14px;">
+  <a href="https://demos.regenstudio.world/footprint-manager/index.html"><img loading="lazy" src="Blogs/calculating-our-own-footprint/fm-dashboard.webp" alt="Where our 2025 emissions come from, in the Footprint Manager: 8.62 tonnes CO₂e, of which 7.74 tonnes business travel, 650 kg capital goods, 212 kg purchased goods and services and 12 kg electricity" style="width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;"></a>
+  <figcaption style="font-size:0.85rem;color:#64748b;margin-top:8px;">Where our 8.6 tonnes CO₂e in 2025 come from, in the Footprint Manager.</figcaption>
+</figure>
+
+<ul>
+  <li><strong>Scope 3.6, business travel: 89.9%</strong> (~7.74 t). Two return trips between São Paulo and Amsterdam (economy, 3.83 t each) account for virtually all of this. Everything else (NL intercity trains, a Nijmegen to Köln car trip, São Paulo Ubers) adds up to 73 kg.</li>
+  <li><strong>Scope 3.2, capital goods: 7.5%</strong> (~650 kg). An iPad and a 32" monitor bought in 2025, booked with all the emissions of making them in the year of purchase.</li>
+  <li><strong>Scope 3.1, purchased goods and services: 2.5%</strong> (~212 kg). Seven software and internet subscriptions (160 kg), fifteen logged entries for business meals and drinks (37 kg), three paperback books and a photobook (9.5 kg), and one year of paid <a href="https://chatgpt.com/" rel="noopener" target="_blank">ChatGPT</a> use (5 kg).</li>
+  <li><strong>Scope 2, electricity: 0.1%</strong> (~12 kg). A 3 m² home office in São Paulo, on a grid that runs mostly on hydropower.</li>
+  <li><strong>Scope 1, direct emissions: 0</strong>. No company vehicles, no on-site combustion.</li>
+</ul>
+
+<figure style="margin:24px 0;">
+  <a href="https://demos.regenstudio.world/footprint-manager/disclosures.html"><img loading="lazy" src="Blogs/calculating-our-own-footprint/fm-disclosures.webp" alt="The VSME page: for each topic whether it is material for us, with the reasoning" style="width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;"></a>
+  <figcaption style="font-size:0.85rem;color:#64748b;margin-top:8px;">The VSME page: which topics are material for us, and why.</figcaption>
+</figure>
+
+<h2>Flying less</h2>
+
+<p>When a footprint is spread over many sources, each at 10 to 20% (some heating, some commuting, some purchased goods), a reduction plan has to address many things at once.</p>
+
+<p>Ours is concentrated. When almost 90% of the footprint is two return tickets, the reduction strategy is clear. We committed to a <strong>40% reduction by 2027</strong> against 2025. The way there is to bundle trips (one return trip per year instead of two) and to <a href="/blog/planting-regen-roots-in-brazil/">settle our base in Brazil</a>, which we did in July 2026. In 2025 we worked from both São Paulo and the Netherlands. With the base in Brazil, the Netherlands becomes a place we visit, so we expect to fly less.</p>
+
+<h2>Smaller items</h2>
+
+<figure style="margin:20px 0 28px;">
+  <p style="font-weight:600;margin:0 0 12px;">Kilograms of CO₂e in 2025, set against one return trip</p>
+  <div style="display:grid;grid-template-columns:minmax(110px,34%) 1fr auto;gap:8px 12px;align-items:center;font-size:0.92rem;">
+    <span>One return trip São Paulo–Amsterdam</span>
+    <div title="One return trip São Paulo–Amsterdam: 3,830 kg" style="height:16px;background:#eef2f0;border-radius:4px;"><div style="width:100.00%;min-width:3px;height:100%;background:#006d38;border-radius:4px;"></div></div>
+    <span style="font-variant-numeric:tabular-nums;color:#334155;">3,830 kg</span>
+    <span>Seven software and internet subscriptions</span>
+    <div title="Seven software and internet subscriptions: 160 kg" style="height:16px;background:#eef2f0;border-radius:4px;"><div style="width:4.18%;min-width:3px;height:100%;background:#94a3b8;border-radius:4px;"></div></div>
+    <span style="font-variant-numeric:tabular-nums;color:#334155;">160 kg</span>
+    <span>Fifteen meal and drink entries</span>
+    <div title="Fifteen meal and drink entries: 37 kg" style="height:16px;background:#eef2f0;border-radius:4px;"><div style="width:0.97%;min-width:3px;height:100%;background:#94a3b8;border-radius:4px;"></div></div>
+    <span style="font-variant-numeric:tabular-nums;color:#334155;">37 kg</span>
+    <span>Home-office electricity</span>
+    <div title="Home-office electricity: 12 kg" style="height:16px;background:#eef2f0;border-radius:4px;"><div style="width:0.31%;min-width:3px;height:100%;background:#94a3b8;border-radius:4px;"></div></div>
+    <span style="font-variant-numeric:tabular-nums;color:#334155;">12 kg</span>
+    <span>A year of chatbot use</span>
+    <div title="A year of chatbot use: 5 kg" style="height:16px;background:#eef2f0;border-radius:4px;"><div style="width:0.13%;min-width:3px;height:100%;background:#94a3b8;border-radius:4px;"></div></div>
+    <span style="font-variant-numeric:tabular-nums;color:#334155;">5 kg</span>
+  </div>
+  <figcaption style="font-size:0.85rem;color:#64748b;margin-top:10px;">Small items next to one return flight, in kg CO₂e. Bars under 1% are not to scale.</figcaption>
+</figure>
+
+<p><strong>Software and internet subscriptions were bigger than expected.</strong> 160 kg from seven recurring services (<a href="https://www.adobe.com/" rel="noopener" target="_blank">Adobe</a>, <a href="https://www.microsoft.com/microsoft-365" rel="noopener" target="_blank">Microsoft 365</a>, internet from <a href="https://www.odido.nl/" rel="noopener" target="_blank">Odido</a>, <a href="https://proton.me/" rel="noopener" target="_blank">Proton</a>, <a href="https://whereby.com/" rel="noopener" target="_blank">Whereby</a>, <a href="https://monday.com/" rel="noopener" target="_blank">Monday.com</a>, <a href="https://www.wix.com/" rel="noopener" target="_blank">Wix</a>) is ~2% of the total. These rows rest on our own rough factors (quality D, range 79 to 330 kg), so read them as an order of magnitude. Nobody thinks of a subscription as a carbon cost, but the data centres and networks behind it use electricity.</p>
+
+<p><strong>Meals are a small share.</strong> Fifteen logged entries for meals and drinks across the year: 37 kg. The largest entry, two burgers in Leiden (10 kg), is about 0.1% of the annual total.</p>
+
+<p><strong>Chatbot use was small in 2025.</strong> A full year of paid <a href="https://chatgpt.com/" rel="noopener" target="_blank">ChatGPT</a> at ~10 prompts a day: about 5 kg, again on a rough factor (quality D). That changed in 2026, when we started working with AI agents every day.</p>
+
+<p>How the Footprint Manager arrives at these numbers, with which factors and where the range comes from, is in <a href="/blog/voluntary-footprint-reporting-system/">the post about the system</a>.</p>
+
+<h2>Compensation</h2>
+
+<p>Besides flying less, we have trees planted, through the <a href="https://climate-cooperative.com/" rel="noopener" target="_blank">Climate Cooperative</a>. 95 trees and shrubs stand for us in Pará and Rondônia, in the north of Brazil, planted and tended by people from the region, in nineteen systems with a GPS location.</p>
+
+<p>Here is the proof that we have the trees: the cooperative's certificate.</p>
+
+<figure style="margin:24px 0;">
+  <a href="https://my.climate-cooperative.com/our-forest" rel="noopener" target="_blank"><img loading="lazy" src="Blogs/calculating-our-own-footprint/climate-cooperative-certificate.webp" alt="Climate Cooperative certificate of contribution for Regen Studio: 95 trees and shrubs, 66.5 tonnes of modelled CO₂ over 20 years, 950 kg of modelled food per year, 19 systems with GPS location in Pará and Rondônia" style="width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;"></a>
+  <figcaption style="font-size:0.85rem;color:#64748b;margin-top:8px;">Certificate CC-00075 of 15 December 2026: 95 trees and shrubs in 19 systems in Pará and Rondônia. Every plot can be seen on <a href="https://my.climate-cooperative.com/our-forest" rel="noopener" target="_blank">the Climate Cooperative's public forest page</a>.</figcaption>
+</figure>
+
+<p>The credits these trees produce have not been retired yet. The Climate Cooperative has not built that in yet, but it will be available in 2027. We will then offset all our years in one go.</p>
+
+<p>According to the certificate, those 95 trees will together store 66.5 tonnes of CO₂ over twenty years and yield 950 kg of food a year. The certificate itself says these are modelled projections and that the contribution is not a CO₂ offset. So the 66.5 tonnes is an expectation for the next twenty years, if the trees stay standing and keep growing. Most of it has yet to happen.</p>
+
+<p>In 2026 we also had three trees planted through the printer <a href="https://www.groenprint.nl/" rel="noopener" target="_blank">Groenprint</a>, by <a href="https://treesforall.nl/" rel="noopener" target="_blank">Trees for All</a> in Costa Rica, with a certificate per tree.</p>
+
+<p><strong>None of this CO₂ compensation has been claimed or sold.</strong> We do not subtract it from our emissions: the Footprint Manager keeps compensation separate, and 8.6 tonnes stays 8.6 tonnes. That is also why we do not call ourselves climate neutral or climate positive. A tree that stores CO₂ over the next twenty years does not undo last year's flight. What we do instead is show where the trees stand, what they are expected to store, and over how many years.</p>
 
 <p style="margin-top: 32px; color: #64748b; font-size: 0.92rem; border-top: 1px solid #e2e8f0; padding-top: 16px;">Acknowledgements: this work builds on a 2023–2024 carbon footprint essay written for Regen Studio, which framed the question and provided the first methodological scaffolding. Any errors in the current inventory are ours.</p>
 
