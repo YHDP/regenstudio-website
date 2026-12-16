@@ -5,8 +5,18 @@
     <link>https://www.regenstudio.world/blog.html</link>
     <description>Innovations that regenerate Humans, Cities and Nature.</description>
     <language>en</language>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <atom:link href="https://www.regenstudio.world/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Our carbon footprint for 2025</title>
+      <link>https://www.regenstudio.world/blog/calculating-our-own-footprint/</link>
+      <guid isPermaLink="true">https://www.regenstudio.world/blog/calculating-our-own-footprint/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Regen Studio emitted about 8.6 tonnes CO₂e in 2025, almost 90% of it from two return flights between São Paulo and Amsterdam. Download the report, see our figures in the demo and read how we plan to cut emissions.</description>
+      <author>noreply@regenstudio.world (Yvo Hunink de Paiva)</author>
+      <category>Circular Economy</category>
+      <enclosure url="https://www.regenstudio.world/Blogs/calculating-our-own-footprint/hero.webp" type="image/webp" length="308228" />
+    </item>
     <item>
       <title>AviSonar: Listening for Biodiversity</title>
       <link>https://www.regenstudio.world/blog/avisonar-biodiversity-evidence/</link>
@@ -219,16 +229,6 @@
       <category>Digital Product Passport</category>
       <category>Circular Business Models</category>
       <enclosure url="https://www.regenstudio.world/Blogs/espr-textile-delegated-act/header-textiles-ESPRAtivo%203%402x.webp" type="image/webp" length="160054" />
-    </item>
-    <item>
-      <title>Try the AI Tax → UBI Simulator: Model How Automation Could Fund a Basic Income</title>
-      <link>https://www.regenstudio.world/blog/demo-ai-tax-ubi/</link>
-      <guid isPermaLink="true">https://www.regenstudio.world/blog/demo-ai-tax-ubi/</guid>
-      <pubDate>Wed, 11 Feb 2026 00:00:00 GMT</pubDate>
-      <description>What if taxing AI-driven automation could fund a universal basic income? Our interactive simulator lets you set the policy parameters and see the numbers play out — revenue collected, monthly payments per citizen, and how it evolves year on year.</description>
-      <author>noreply@regenstudio.world (Yvo Hunink de Paiva)</author>
-      <category>Innovation Services</category>
-      <enclosure url="https://www.regenstudio.world/Images/demo-ai-tax-ubi.svg" type="image/svg+xml" length="7031" />
     </item>
   </channel>
 </rss>

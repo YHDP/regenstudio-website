@@ -21,9 +21,9 @@
   "featuredImage": "hero.webp",
   "featuredImageAlt": "Eén grote voetafdruk van driehoeken: de zool groen, de tenen blauw en goud, met het logo van Regen Studio midden op de zool, uitgespaard uit de driehoeken",
   "excerpt": "Regen Studio stootte in 2025 ongeveer 8,6 ton CO₂e uit, waarvan bijna 90% van twee retourvluchten tussen São Paulo en Amsterdam. Download het rapport, bekijk onze cijfers in de demo en lees hoe we de uitstoot willen verlagen.",
-  "published": false,
+  "published": true,
   "review": {
-    "text": "draft",
-    "assets": "draft"
+    "text": "approved",
+    "assets": "approved"
   }
 }

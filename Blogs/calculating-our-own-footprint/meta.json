@@ -21,9 +21,9 @@
   "featuredImage": "hero.webp",
   "featuredImageAlt": "One large footprint made of triangles: the sole green, the toes blue and gold, with the Regen Studio logo in the middle of the sole, cut out of the triangles",
   "excerpt": "Regen Studio emitted about 8.6 tonnes CO₂e in 2025, almost 90% of it from two return flights between São Paulo and Amsterdam. Download the report, see our figures in the demo and read how we plan to cut emissions.",
-  "published": false,
+  "published": true,
   "review": {
-    "text": "draft",
-    "assets": "draft"
+    "text": "approved",
+    "assets": "approved"
   }
 }

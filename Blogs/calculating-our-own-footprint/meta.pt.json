@@ -21,9 +21,9 @@
   "featuredImage": "hero.webp",
   "featuredImageAlt": "Uma grande pegada feita de triângulos: a sola verde, os dedos azuis e dourados, com o logo da Regen Studio no meio da sola, recortado dos triângulos",
   "excerpt": "A Regen Studio emitiu cerca de 8,6 toneladas de CO₂e em 2025, quase 90% delas de duas viagens aéreas de ida e volta entre São Paulo e Amsterdam. Baixe o relatório, veja nossos números na demonstração e leia como pretendemos reduzir as emissões.",
-  "published": false,
+  "published": true,
   "review": {
-    "text": "draft",
-    "assets": "draft"
+    "text": "approved",
+    "assets": "approved"
   }
 }
